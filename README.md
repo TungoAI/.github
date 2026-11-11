@@ -27,8 +27,8 @@
 
 | Язык | Репозиторий | Пакет |
 | :--- | :--- | :--- |
-| **TypeScript / JS** | [tungo-sdk-typescript](https://github.com/TungoAI/tungo-sdk-typescript) | `@tungo/sdk` |
-| **Python** | [tungo-sdk-python](https://github.com/TungoAI/tungo-sdk-python) | `tungo-sdk` |
+| **TypeScript / JS** | [tungo-sdk-typescript](https://github.com/TungoAI/tungo-sdk-typescript) | `@tungoai/sdk` |
+| **Python** | [tungo-sdk-python](https://github.com/TungoAI/tungo-sdk-python) | `tungoai` |
 | **Go** | [tungo-sdk-go](https://github.com/TungoAI/tungo-sdk-go) | `github.com/TungoAI/tungo-sdk-go` |
 | **Rust** | [tungo-sdk-rust](https://github.com/TungoAI/tungo-sdk-rust) | `tungo-sdk` |
 | **PHP** | [tungo-sdk-php](https://github.com/TungoAI/tungo-sdk-php) | `tungo/sdk` |
