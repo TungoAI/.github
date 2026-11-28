@@ -1,39 +1,17 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TungoAI/.github/main/assets/logo-tungo-dark.svg">
+    <img src="https://raw.githubusercontent.com/TungoAI/.github/main/assets/logo-tungo.svg" alt="Tungo" width="240">
+  </picture>
+</p>
 
-<br />
+<p align="center"><b>Русский</b> · <a href="https://github.com/TungoAI/.github/blob/main/profile/README.kk.md">Қазақша</a> · <a href="https://github.com/TungoAI/.github/blob/main/profile/README.en.md">English</a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TungoAI/.github/main/assets/logo02.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TungoAI/.github/main/assets/logo03.svg" />
-  <img alt="Tungo AI" src="https://raw.githubusercontent.com/TungoAI/.github/main/assets/logo03.svg" width="280" />
-</picture>
+**Tungo** — ИИ-бухгалтер для «1С:Бухгалтерии для Казахстана». Отвечает цифрами из вашей базы 1С и записывает
+документы только после вашего одобрения.
 
-<br />
-<br />
+- Сайт: [tungo.kz](https://tungo.kz) · документация: [docs.tungo.kz](https://docs.tungo.kz)
+- Скачать расширение для 1С и Tungo Connector: [tungo-releases](https://github.com/TungoAI/tungo-releases)
+- SDK для API Tungo: [TypeScript / JavaScript](https://github.com/TungoAI/tungo-sdk-typescript) · [Python](https://github.com/TungoAI/tungo-sdk-python) · [Go](https://github.com/TungoAI/tungo-sdk-go) · [Rust](https://github.com/TungoAI/tungo-sdk-rust) · [PHP](https://github.com/TungoAI/tungo-sdk-php) · [Java](https://github.com/TungoAI/tungo-sdk-java) · [Kotlin](https://github.com/TungoAI/tungo-sdk-kotlin) · [Swift](https://github.com/TungoAI/tungo-sdk-swift) · [Ruby](https://github.com/TungoAI/tungo-sdk-ruby) · [C# / .NET](https://github.com/TungoAI/tungo-sdk-dotnet)
 
-**Интеллектуальная платформа автоматизации 1С и корпоративного учёта**
-
-[tungo.kz](https://tungo.kz) · [Документация API](https://api.tungo.kz/docs)
-
-</div>
-
----
-
-**Tungo AI** объединяет учётные базы 1С, первичные документы, банковские выписки и бизнес-процессы компании в единую систему с ИИ-ассистентом.
-
-### Официальные SDK
-
-Готовые клиентские библиотеки для интеграции с платформой Tungo AI:
-
-| Язык | Репозиторий | Пакет |
-| :--- | :--- | :--- |
-| **TypeScript / JS** | [tungo-sdk-typescript](https://github.com/TungoAI/tungo-sdk-typescript) | `@tungoai/sdk` |
-| **Python** | [tungo-sdk-python](https://github.com/TungoAI/tungo-sdk-python) | `tungoai` |
-| **Go** | [tungo-sdk-go](https://github.com/TungoAI/tungo-sdk-go) | `github.com/TungoAI/tungo-sdk-go` |
-| **Rust** | [tungo-sdk-rust](https://github.com/TungoAI/tungo-sdk-rust) | `tungo-sdk` |
-| **PHP** | [tungo-sdk-php](https://github.com/TungoAI/tungo-sdk-php) | `tungo/sdk` |
-| **Java** | [tungo-sdk-java](https://github.com/TungoAI/tungo-sdk-java) | `kz.tungo:tungo-sdk` |
-| **Kotlin** | [tungo-sdk-kotlin](https://github.com/TungoAI/tungo-sdk-kotlin) | `kz.tungo:tungo-sdk-kotlin` |
-| **Swift** | [tungo-sdk-swift](https://github.com/TungoAI/tungo-sdk-swift) | `TungoSDK` |
-| **Ruby** | [tungo-sdk-ruby](https://github.com/TungoAI/tungo-sdk-ruby) | `tungo-sdk` |
-| **C# / .NET** | [tungo-sdk-dotnet](https://github.com/TungoAI/tungo-sdk-dotnet) | `Tungo.Sdk` |
+Поддержка — через личный кабинет Tungo ([app.tungo.kz](https://app.tungo.kz)).
